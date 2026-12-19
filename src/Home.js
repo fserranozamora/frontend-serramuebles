@@ -17,7 +17,7 @@ const Home = () => {
                     titulo={"Página principal"}
                     breadCrumb1={"Inicio"}
                     breadCrumb2={"Página principal"}
-                    ruta1={"/"}
+                    ruta1={"/home"}
                 />
 
                 <section className="content">
