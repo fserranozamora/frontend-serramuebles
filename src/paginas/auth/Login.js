@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import logo from "../../img/logo_serramuebles.png";
 import { Link, useNavigate } from 'react-router-dom';
-import Footer from '../../componentes/Footer';
 import APIInvoke from '../../configuracion/APIInvoke';
 import swal from 'sweetalert';
 
@@ -167,7 +166,6 @@ const Login = () => {
                     </div>
                 </div>
             </div>
-            <Footer />
         </div>
     );
 };
