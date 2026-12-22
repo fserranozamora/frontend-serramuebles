@@ -18,7 +18,7 @@ const Footer = () => {
 
             {/* Sección de Versión: Centrada abajo en móviles y a la extrema derecha en laptops/PC */}
             <div className="text-muted">
-                <b>&nbsp;Version</b> 1.0.12
+                <b>&nbsp;Version</b> 1.0.13
             </div>
             
         </footer>
