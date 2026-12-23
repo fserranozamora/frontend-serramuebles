@@ -11,14 +11,14 @@ const Footer = () => {
             
             {/* Sección de Copyright con tus datos reales */}
             <div className="mb-2 mb-md-0">
-                <strong>Copyright &copy; 2026 - Laboratorios Serrano S.A.S.</strong>
+                <strong>Copyright &copy; {new Date().getFullYear()}{' '} - Laboratorios Serrano S.A.S.</strong>
                 {/* Un pequeño texto complementario estándar opcional para equilibrar el diseño en smartphones */}
                 <span className="text-muted small d-block d-sm-inline ml-sm-1">Todos los derechos reservados.</span>
             </div>
 
             {/* Sección de Versión: Centrada abajo en móviles y a la extrema derecha en laptops/PC */}
             <div className="text-muted">
-                <b>&nbsp;Version</b> 1.0.13
+                <b>&nbsp;Version</b> 1.0.14
             </div>
             
         </footer>
